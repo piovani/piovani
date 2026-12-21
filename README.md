@@ -51,7 +51,7 @@ I write and record about backend engineering, mostly Go and cloud:
 
 ## Open source contributions
 62 merged pull requests in public projects, among them:
-- **[moov-io](https://github.com/moov-io)** (payments and banking in Go): ACH, ISO 8583, ISO 20022, BAI2, Metro2, X12, TR-31, DUKPT and more. Around 50 merged PRs across 20+ repositories.
+- **[moov-io](https://github.com/moov-io)** (payments and banking in Go): ACH, ISO 8583, ISO 20022, BAI2, Metro2, X12, TR-31, DUKPT and more. 50 merged PRs across 19 repositories.
 - **[gofiber/fiber](https://github.com/gofiber/fiber)** and its [CLI](https://github.com/gofiber/cli), [storage](https://github.com/gofiber/storage) and [template](https://github.com/gofiber/template) repositories.
 - **[kubernetes/kubernetes](https://github.com/kubernetes/kubernetes)**, [protolint](https://github.com/yoheimuta/protolint), [go-mitmproxy](https://github.com/lqqyt2423/go-mitmproxy) and [HttpArena](https://github.com/http-arena/HttpArena).
 [All merged PRs](https://github.com/pulls?q=is%3Apr+author%3Apiovani+is%3Amerged+-user%3Apiovani)
