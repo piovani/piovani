@@ -50,9 +50,44 @@ I write and record about backend engineering, mostly Go and cloud:
 **[oracle](https://github.com/piovani/oracle)**: a Go CLI that syncs B3 stock quotes into Postgres, builds next-day swing-trade plans and backtests them day by day. Unit and integration tested.
 
 ## Open source contributions
-- **moov-io** (payments and banking in Go): [ach](https://github.com/moov-io/ach), [ach-test-harness](https://github.com/moov-io/ach-test-harness), [ach-web-viewer](https://github.com/moov-io/ach-web-viewer), [achgateway](https://github.com/moov-io/achgateway), [bai2](https://github.com/moov-io/bai2), [base](https://github.com/moov-io/base), [bertlv](https://github.com/moov-io/bertlv), [cadeft](https://github.com/moov-io/cadeft), [cryptfs](https://github.com/moov-io/cryptfs), [dukpt](https://github.com/moov-io/dukpt), [fed](https://github.com/moov-io/fed), [fedach](https://github.com/moov-io/fedach), [fednow20022](https://github.com/moov-io/fednow20022), [fincen](https://github.com/moov-io/fincen), [frbstatus](https://github.com/moov-io/frbstatus), [go-ftp](https://github.com/moov-io/go-ftp), [go-sftp](https://github.com/moov-io/go-sftp), [imagecashletter](https://github.com/moov-io/imagecashletter), [iso3166](https://github.com/moov-io/iso3166), [iso4217](https://github.com/moov-io/iso4217), [iso8583](https://github.com/moov-io/iso8583), [metro2](https://github.com/moov-io/metro2), [pinblock](https://github.com/moov-io/pinblock), [rtp20022](https://github.com/moov-io/rtp20022), [signedxml](https://github.com/moov-io/signedxml), [tr31](https://github.com/moov-io/tr31), [watchman](https://github.com/moov-io/watchman), [x12](https://github.com/moov-io/x12)
-- **gofiber**: [cli](https://github.com/gofiber/cli), [fiber](https://github.com/gofiber/fiber), [storage](https://github.com/gofiber/storage), [template](https://github.com/gofiber/template)
-- **Others**: [http-arena/HttpArena](https://github.com/http-arena/HttpArena), [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes), [lqqyt2423/go-mitmproxy](https://github.com/lqqyt2423/go-mitmproxy), [yoheimuta/protolint](https://github.com/yoheimuta/protolint), [zk-org/zk](https://github.com/zk-org/zk)
+
+I mostly contribute to Go projects: the language tooling, cloud native infrastructure, web frameworks and payments.
+
+### ☸️ [Kubernetes](https://github.com/kubernetes/kubernetes)
+
+- **kubernetes**: [return the Stat error from GetProcessStart](https://github.com/kubernetes/kubernetes/pull/145186) in component-base
+- **controller-runtime**: [document that conversion does not guarantee a deep copy](https://github.com/kubernetes-sigs/controller-runtime/pull/3730)
+
+### 🐹 [Go](https://github.com/golang)
+
+- **x/tools**: [remove ExitIfSmallMachine](https://github.com/golang/tools/commit/53dd174f) from internal/testenv
+- **In review**: [clearer `cmd/go` diagnostics, fixes and examples](https://github.com/golang/go/pulls/piovani) in golang/go, and [decoding of the arm64 CAS instructions](https://github.com/golang/arch/pull/33) in x/arch
+
+### 🍸 [Gin](https://github.com/gin-gonic/gin)
+
+- [Encode spaces as %20 in `FileAttachment` filenames](https://github.com/gin-gonic/gin/pull/4951)
+- [Apply `ReadHeaderTimeout` in `RunUnix`](https://github.com/gin-gonic/gin/pull/4950)
+
+### ⚡ [gofiber](https://github.com/search?q=author%3Apiovani+org%3Agofiber+is%3Apr+is%3Amerged&type=pullrequests)
+
+- **template**: new Jinja template engine
+- **cli**: interactive middleware selection when creating a project
+- **storage**: fix the SurrealDB sign-in order
+- **fiber**: docs, test coverage and test cleanup
+
+### 🏦 [moov-io](https://github.com/search?q=author%3Apiovani+org%3Amoov-io+is%3Apr+is%3Amerged&type=pullrequests) · payments and banking
+
+- **cryptfs**: reject messages not signed by a configured public key
+- **tr31**: return errors instead of panicking on truncated key blocks
+- **signedxml**: compute reference digests in the element's namespace context
+- **bertlv**: limit composite nesting depth when decoding
+- **rtp20022**: use the US Eastern date in generated IDs
+- **achgateway**: Slack webhooks for error alerting
+
+### 🌍 More
+
+[buildtools](https://github.com/bazel-contrib/buildtools), [protolint](https://github.com/yoheimuta/protolint), [zk](https://github.com/zk-org/zk), [enmime](https://github.com/jhillyerd/enmime), [go-mitmproxy](https://github.com/lqqyt2423/go-mitmproxy) and [HttpArena](https://github.com/http-arena/HttpArena).
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/allison-piovani/) · [Linktree](https://linktr.ee/apiovani)
