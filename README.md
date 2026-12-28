@@ -51,23 +51,42 @@ I write and record about backend engineering, mostly Go and cloud:
 
 ## Open source contributions
 
-I mostly contribute to Go projects around **payments and web frameworks**: fixing bugs, hardening parsers and filling test gaps.
+I mostly contribute to Go projects: the language tooling, cloud native infrastructure, web frameworks and payments.
+
+### ☸️ [Kubernetes](https://github.com/kubernetes/kubernetes)
+
+- **kubernetes**: [return the Stat error from GetProcessStart](https://github.com/kubernetes/kubernetes/pull/145186) in component-base
+- **controller-runtime**: [document that conversion does not guarantee a deep copy](https://github.com/kubernetes-sigs/controller-runtime/pull/3730)
+
+### 🐹 [Go](https://github.com/golang)
+
+- **x/tools**: [remove ExitIfSmallMachine](https://github.com/golang/tools/commit/53dd174f) from internal/testenv
+- **In review**: [clearer `cmd/go` diagnostics, fixes and examples](https://github.com/golang/go/pulls/piovani) in golang/go, and [decoding of the arm64 CAS instructions](https://github.com/golang/arch/pull/33) in x/arch
+
+### 🍸 [Gin](https://github.com/gin-gonic/gin)
+
+- [Encode spaces as %20 in `FileAttachment` filenames](https://github.com/gin-gonic/gin/pull/4951)
+- [Apply `ReadHeaderTimeout` in `RunUnix`](https://github.com/gin-gonic/gin/pull/4950)
+
+### ⚡ [gofiber](https://github.com/search?q=author%3Apiovani+org%3Agofiber+is%3Apr+is%3Amerged&type=pullrequests)
+
+- **template**: new Jinja template engine
+- **cli**: interactive middleware selection when creating a project
+- **storage**: fix the SurrealDB sign-in order
+- **fiber**: docs, test coverage and test cleanup
 
 ### 🏦 [moov-io](https://github.com/search?q=author%3Apiovani+org%3Amoov-io+is%3Apr+is%3Amerged&type=pullrequests) · payments and banking
 
-70 merged PRs across 28 repositories. Some examples:
-
 - **cryptfs**: reject messages not signed by a configured public key
 - **tr31**: return errors instead of panicking on truncated key blocks
+- **signedxml**: compute reference digests in the element's namespace context
+- **bertlv**: limit composite nesting depth when decoding
 - **rtp20022**: use the US Eastern date in generated IDs
+- **achgateway**: Slack webhooks for error alerting
 
-### ⚡ [gofiber](https://github.com/search?q=author%3Apiovani+org%3Agofiber+is%3Apr+is%3Amerged&type=pullrequests) · web framework
+### 🌍 More
 
-12 merged PRs, including a new **Jinja template engine** and interactive middleware selection in the CLI.
-
-### 🌍 Across the Go ecosystem
-
-Merged fixes in [Kubernetes](https://github.com/kubernetes/kubernetes), [controller-runtime](https://github.com/kubernetes-sigs/controller-runtime), [Gin](https://github.com/gin-gonic/gin), [buildtools](https://github.com/bazel-contrib/buildtools), [protolint](https://github.com/yoheimuta/protolint), [zk](https://github.com/zk-org/zk), [enmime](https://github.com/jhillyerd/enmime), [go-mitmproxy](https://github.com/lqqyt2423/go-mitmproxy) and [HttpArena](https://github.com/http-arena/HttpArena).
+[buildtools](https://github.com/bazel-contrib/buildtools), [protolint](https://github.com/yoheimuta/protolint), [zk](https://github.com/zk-org/zk), [enmime](https://github.com/jhillyerd/enmime), [go-mitmproxy](https://github.com/lqqyt2423/go-mitmproxy) and [HttpArena](https://github.com/http-arena/HttpArena).
 
 ## Contact
 
