@@ -67,7 +67,7 @@ I mostly contribute to Go projects around **payments and web frameworks**: fixin
 
 ### 🌍 Across the Go ecosystem
 
-Merged fixes in [Kubernetes](https://github.com/kubernetes/kubernetes), [controller-runtime](https://github.com/kubernetes-sigs/controller-runtime), [Gin](https://github.com/gin-gonic/gin), [buildtools](https://github.com/bazel-contrib/buildtools), [protolint](https://github.com/yoheimuta/protolint) and [zk](https://github.com/zk-org/zk), among others.
+Merged fixes in [Kubernetes](https://github.com/kubernetes/kubernetes), [controller-runtime](https://github.com/kubernetes-sigs/controller-runtime), [Gin](https://github.com/gin-gonic/gin), [buildtools](https://github.com/bazel-contrib/buildtools), [protolint](https://github.com/yoheimuta/protolint), [zk](https://github.com/zk-org/zk), [enmime](https://github.com/jhillyerd/enmime), [go-mitmproxy](https://github.com/lqqyt2423/go-mitmproxy) and [HttpArena](https://github.com/http-arena/HttpArena).
 
 ## Contact
 
